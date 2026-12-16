@@ -1,0 +1,13 @@
+Card Serial: T-02
+
+User Story:
+As a Registration Officer,
+I want to update participant information,
+So that I can keep participant records accurate and up to date.
+
+Acceptance Criteria:
+
+1. The officer can find an existing participant.
+2. The officer can edit participant information.
+3. The officer can save the updated information.
+4. The system displays the updated participant information.
