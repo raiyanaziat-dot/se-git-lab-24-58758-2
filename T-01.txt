@@ -1,0 +1,15 @@
+Card Serial: T-01
+
+Title: View All Registrations
+
+User Story:
+
+As a Registration Officer, I want to view all registrations so that I can monitor and manage participant registrations easily.
+
+Acceptance Criteria:
+
+1. The system displays all registered participants.
+2. Each registration shows the participant's information.
+3. The Registration Officer can view registration details.
+4. The registration list is displayed clearly.
+5. The system shows a message if no registrations are available.
